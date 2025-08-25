@@ -1,0 +1,152 @@
+[
+    {
+        "id": 1756129103575,
+        "date": "2025-07-27",
+        "productive": false
+    },
+    {
+        "id": 1756129103576,
+        "date": "2025-07-28",
+        "productive": true
+    },
+    {
+        "id": 1756129103577,
+        "date": "2025-07-29",
+        "productive": true
+    },
+    {
+        "id": 1756129103578,
+        "date": "2025-07-30",
+        "productive": true
+    },
+    {
+        "id": 1756129103579,
+        "date": "2025-07-31",
+        "productive": true
+    },
+    {
+        "id": 1756129103580,
+        "date": "2025-08-01",
+        "productive": true
+    },
+    {
+        "id": 1756129103581,
+        "date": "2025-08-02",
+        "productive": false
+    },
+    {
+        "id": 1756129103582,
+        "date": "2025-08-03",
+        "productive": false
+    },
+    {
+        "id": 1756129103583,
+        "date": "2025-08-04",
+        "productive": false
+    },
+    {
+        "id": 1756129103584,
+        "date": "2025-08-05",
+        "productive": true
+    },
+    {
+        "id": 1756129103585,
+        "date": "2025-08-06",
+        "productive": true
+    },
+    {
+        "id": 1756129103586,
+        "date": "2025-08-07",
+        "productive": true
+    },
+    {
+        "id": 1756129103587,
+        "date": "2025-08-08",
+        "productive": true
+    },
+    {
+        "id": 1756129103588,
+        "date": "2025-08-09",
+        "productive": false
+    },
+    {
+        "id": 1756129103589,
+        "date": "2025-08-10",
+        "productive": true
+    },
+    {
+        "id": 1756136024600.3235,
+        "date": "2025-08-11",
+        "productive": false
+    },
+    {
+        "id": 1756136024600.8486,
+        "date": "2025-08-12",
+        "productive": false
+    },
+    {
+        "id": 1756136024600.3784,
+        "date": "2025-08-13",
+        "productive": false
+    },
+    {
+        "id": 1756136024600.0398,
+        "date": "2025-08-14",
+        "productive": false
+    },
+    {
+        "id": 1756136024600.9187,
+        "date": "2025-08-15",
+        "productive": false
+    },
+    {
+        "id": 1756136024600.4277,
+        "date": "2025-08-16",
+        "productive": false
+    },
+    {
+        "id": 1756136024600.2415,
+        "date": "2025-08-17",
+        "productive": false
+    },
+    {
+        "id": 1756136024600.9792,
+        "date": "2025-08-18",
+        "productive": false
+    },
+    {
+        "id": 1756136024600.211,
+        "date": "2025-08-19",
+        "productive": false
+    },
+    {
+        "id": 1756136024600.6235,
+        "date": "2025-08-20",
+        "productive": false
+    },
+    {
+        "id": 1756136024600.7744,
+        "date": "2025-08-21",
+        "productive": false
+    },
+    {
+        "id": 1756136024600.1838,
+        "date": "2025-08-22",
+        "productive": false
+    },
+    {
+        "id": 1756136024600.0762,
+        "date": "2025-08-23",
+        "productive": false
+    },
+    {
+        "id": 1756136024600.0627,
+        "date": "2025-08-24",
+        "productive": false
+    },
+    {
+        "id": 1756136024600,
+        "date": "2025-08-25",
+        "productive": true
+    }
+]
